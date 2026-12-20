@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Todo</string>
+    <string name="widget_description">Shows your pinned and upcoming tasks</string>
+</resources>
